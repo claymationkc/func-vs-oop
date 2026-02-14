@@ -1,0 +1,14 @@
+{
+  "name": "func-vs-oop",
+  "version": "1.0.0",
+  "description": "Deep-dive comparison of Functional vs Object-Oriented programming paradigms",
+  "type": "module",
+  "scripts": {
+    "ex1": "node examples/01-state-and-data.js",
+    "ex2": "node examples/02-composition-vs-inheritance.js",
+    "ex3": "node examples/03-error-handling.js",
+    "ex4": "node examples/04-real-world-cart.js",
+    "ex5": "node examples/05-side-effects-and-purity.js",
+    "all": "for f in examples/*.js; do echo \"\\n========== Running $f ==========\"; node $f; done"
+  }
+}
